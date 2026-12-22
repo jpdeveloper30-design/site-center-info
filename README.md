@@ -1,6 +1,13 @@
 # Site Center Info
 
-Site da Center Info Computadores.
+Site institucional da Center Info Computadores, em Uberlândia MG, com apresentação da empresa, serviços e canais de contato.
 
-🔗 [Acessar o site](https://centerinfotecnologia.com.br)
+## Tecnologias
 
+- HTML
+- CSS
+- JavaScript
+
+## Site oficial
+
+[centerinfotecnologia.com.br](https://centerinfotecnologia.com.br)
